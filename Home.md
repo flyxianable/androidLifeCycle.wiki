@@ -26,11 +26,11 @@ onRestart ——> onStart ——> onResume
 
 ### 3、A跳转B的调用顺序
 
-A：onPause ——> B顺序1(B：onCreate ——> B：onStart ——> B：onResume) ——> A：onStop
+A：onPause ——> B顺序1( B：onCreate ——> B：onStart ——> B：onResume ) ——> A：onStop
 
 ### 4、关闭B的调用顺序 （在B页面按返回键）
 
-B：onPause ——> A顺序3（A： onRestart ——> A： onStart ——> A： onResume） ——> B： onStop  ——>  B： onDestroy
+B：onPause ——> A顺序3（ A： onRestart ——> A： onStart ——> A： onResume ） ——> B： onStop  ——>  B： onDestroy
 
 
 
