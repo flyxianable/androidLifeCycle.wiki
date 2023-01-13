@@ -16,9 +16,13 @@ https://www.jianshu.com/p/fb44584daee3
 
 onCreate ——>  onStart ——>   onResume
 
-### 2、Activity切换到后台的调用顺序
+### 2、Activity关闭的调用顺序
 
 onPause ——> onStop
+
+### 2、Activity切换到后台的调用顺序
+
+onPause ——> onStop ——>  onDestroy
 
 ### 3、Activity切换回前台的调用顺序
 
