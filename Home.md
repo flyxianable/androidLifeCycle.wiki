@@ -16,26 +16,24 @@ https://www.jianshu.com/p/fb44584daee3
 
 onCreate ——>  onStart ——>   onResume
 
-### 2、Activity关闭的调用顺序
+### 2、Activity切换到后台的调用顺序
 
 onPause ——> onStop
 
-### 2、Activity切换到后台的调用顺序
+### 3、Activity关闭的调用顺序
 
 onPause ——> onStop ——>  onDestroy
 
-### 3、Activity切换回前台的调用顺序
+### 4、Activity切换回前台的调用顺序
 
 onRestart ——> onStart ——> onResume
 
-### 3、A跳转B的调用顺序
+### 5、A跳转B的调用顺序
 
 A：onPause ——> B顺序1( B：onCreate ——> B：onStart ——> B：onResume ) ——> A：onStop
 
-### 4、关闭B的调用顺序 （在B页面按返回键）
+### 6、关闭B的调用顺序 （在B页面按返回键）
 
 B：onPause ——> A顺序3（ A： onRestart ——> A： onStart ——> A： onResume ） ——> B： onStop  ——>  B： onDestroy
-
-
 
 
