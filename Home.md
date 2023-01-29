@@ -14,7 +14,7 @@ https://www.jianshu.com/p/fb44584daee3
 
 ### 1、Activity启动的调用顺序
 
-onCreate ——>  onStart ——>   onResume
+onCreate ——>  onStart （可见） ——>   onResume （可交互）
 
 ### 2、Activity切换到后台的调用顺序
 
